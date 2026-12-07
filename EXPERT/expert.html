@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Language Expert Dashboard - Ethioling</title>
+    <link rel="stylesheet" href="expert.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <div class="logo">
+            📚 ETHIOLING EXPERT
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="expert.html" class="active">Expert Panel</a>
+        </nav>
+
+        <a href="index.html" class="signout">Sign Out</a>
+
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="container">
+
+        <div class="header">
+            <h1>📚 Language Expert Dashboard</h1>
+            <p>Manage dictionary words and upload audio pronunciations.</p>
+        </div>
+
+        <!-- ADD WORD FORM -->
+        <section class="card">
+
+            <h2>➕ Add New Dictionary Word</h2>
+
+            <form>
+
+                <div class="form-row">
+
+                    <input type="text" placeholder="English Word" required>
+
+                    <input type="text" placeholder="Amharic (አማርኛ)" required>
+
+                    <input type="text" placeholder="Afan Oromo" required>
+
+                    <input type="text" placeholder="Tigrinya" required>
+
+                </div>
+
+                <div class="form-row audio-row">
+
+                    <input type="file" accept="audio/*">
+
+                    <button type="button" class="btn-add">
+                        Save Word
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+        <!-- DICTIONARY TABLE -->
+        <section class="card">
+
+            <h2>📖 Manage Dictionary Knowledge</h2>
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>English</th>
+                            <th>Amharic</th>
+                            <th>Afan Oromo</th>
+                            <th>Tigrinya</th>
+                            <th>Audio</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Hello</td>
+                            <td>ሰላም</td>
+                            <td>Akkam</td>
+                            <td>ሰላም</td>
+                            <td>No Audio</td>
+                            <td>
+                                <button type="button" class="btn-delete">
+                                    Delete
+                                </button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Thank You</td>
+                            <td>አመሰግናለሁ</td>
+                            <td>Galatoomi</td>
+                            <td>የቐንየለይ</td>
+                            <td>No Audio</td>
+                            <td>
+                                <button type="button" class="btn-delete">
+                                    Delete
+                                </button>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
