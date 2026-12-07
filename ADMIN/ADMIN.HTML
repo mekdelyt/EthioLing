@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADMIN DASHBOARD - ETHIOLING</title>
+    <!-- FONT AWESOME ICONS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="ADMIN.CSS">
+</head>
+<body>
+
+    <!-- TOP NAVIGATION -->
+    <nav class="navbar">
+        <div class="nav-left">
+            <div class="logo">
+                <img src="../logo.png" alt="ETHIOLING LOGO" class="logo-img">
+                <span>ETHIOLING ADMIN</span>
+            </div>
+            <div class="nav-icons">
+                <a href="../home.html" class="nav-item"><i class="fa-solid fa-house"></i> HOME</a>
+                <a href="ADMIN.HTML" class="nav-item active"><i class="fa-solid fa-user-shield"></i> ADMIN PANEL</a>
+            </div>
+        </div>
+        <a href="../index.html" class="signout">SIGN OUT</a>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main class="page-container">
+        
+        <!-- HEADER -->
+        <header class="admin-header">
+            <h1>⚙️ ADMIN DASHBOARD</h1>
+            <p>MANAGE USERS, EXPERTS, AND PLATFORM DATA.</p>
+        </header>
+
+        <!-- STATS CARDS -->
+        <section class="stats-grid" aria-label="PLATFORM STATISTICS">
+            <div class="stat-card">
+                <div class="icon-box bg-blue"><i class="fa-solid fa-users"></i></div>
+                <div>
+                    <h2 id="totalUsers">3</h2>
+                    <p>TOTAL USERS</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="icon-box bg-green"><i class="fa-solid fa-book"></i></div>
+                <div>
+                    <h2 id="totalWords">1,240</h2>
+                    <p>DICTIONARY WORDS</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="icon-box bg-orange"><i class="fa-solid fa-graduation-cap"></i></div>
+                <div>
+                    <h2 id="totalExperts">1</h2>
+                    <p>LANGUAGE EXPERTS</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CREATE USER FORM -->
+        <section class="card" aria-label="CREATE NEW USER">
+            <h2>➕ CREATE NEW USER</h2>
+            <form id="createUserForm" action="#" method="post">
+                <div class="form-row">
+                    <input type="text" id="newUsername" name="username" placeholder="USERNAME" required>
+                    <input type="email" id="newEmail" name="email" placeholder="EMAIL ADDRESS" required>
+                    <input type="password" id="newPassword" name="password" placeholder="PASSWORD" required>
+                    <select id="newRole" name="role">
+                        <option value="learner">LEARNER</option>
+                        <option value="expert">LANGUAGE EXPERT</option>
+                    </select>
+                    <button type="submit" class="btn-add">ADD USER</button>
+                </div>
+            </form>
+        </section>
+
+        <!-- USER MANAGEMENT TABLE -->
+        <section class="card" aria-label="MANAGE USERS">
+            <h2>👥 MANAGE USERS</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>USERNAME</th>
+                            <th>EMAIL</th>
+                            <th>ROLE</th>
+                            <th>ACTIONS</th>
+                        </tr>
+                    </thead>
+                    <tbody id="userTableBody">
+                        <tr>
+                            <td>ABEBE_B</td>
+                            <td>ABEBE@ETHIOLING.ORG</td>
+                            <td><span class="badge badge-learner">LEARNER</span></td>
+                            <td>
+                                <button type="button" class="btn-delete">
+                                    <i class="fa-solid fa-trash"></i> DELETE
+                                </button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>SELAM_EXPERT</td>
+                            <td>SELAM@ETHIOLING.ORG</td>
+                            <td><span class="badge badge-expert">LANGUAGE EXPERT</span></td>
+                            <td>
+                                <button type="button" class="btn-delete">
+                                    <i class="fa-solid fa-trash"></i> DELETE
+                                </button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>DAWIT_K</td>
+                            <td>DAWIT@ETHIOLING.ORG</td>
+                            <td><span class="badge badge-learner">LEARNER</span></td>
+                            <td>
+                                <button type="button" class="btn-delete">
+                                    <i class="fa-solid fa-trash"></i> DELETE
+                                </button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
