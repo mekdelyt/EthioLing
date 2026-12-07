@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Language Expert Dashboard - Ethioling</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="expert.css">
+</head>
+<body>
+
+    <!-- TOP NAVIGATION -->
+    <div class="navbar">
+        <div class="nav-left">
+            <div class="logo">
+                <img src="../logo.png" alt="Ethioling Logo" class="logo-img">
+                <span>ETHIOLING EXPERT</span>
+            </div>
+            <div class="nav-icons">
+                <a href="../home.html" class="nav-item"><i class="fa-solid fa-house"></i> Home</a>
+                <a href="expert.html" class="nav-item active"><i class="fa-solid fa-graduation-cap"></i> Expert Panel</a>
+            </div>
+        </div>
+        <div class="signout" onclick="window.location.href='../index.html'">sign out</div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="page-container">
+        
+        <div class="admin-header">
+            <h1>📚 Language Expert Dashboard</h1>
+            <p>Manage dictionary words and upload audio pronunciations.</p>
+        </div>
+
+        <!-- ADD WORD FORM -->
+        <div class="card">
+            <h2>➕ Add New Dictionary Word</h2>
+            <form id="addWordForm" onsubmit="handleAddWord(event)">
+                <div class="form-row">
+                    <input type="text" id="wordEnglish" placeholder="English Word" required>
+                    <input type="text" id="wordAmharic" placeholder="Amharic (አማርኛ)" required>
+                    <input type="text" id="wordOromo" placeholder="Afan Oromo" required>
+                    <input type="text" id="wordTigrinya" placeholder="Tigrinya" required>
+                </div>
+                <div class="form-row audio-row">
+                    <input type="file" id="audioUpload" accept="audio/*" class="file-input">
+                    <button type="submit" class="btn-add">Save Word</button>
+                </div>
+            </form>
+        </div>
+
+        <!-- WORD MANAGEMENT TABLE -->
+        <div class="card">
+            <h2>📖 Manage Dictionary Knowledge</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>English</th>
+                            <th>Amharic</th>
+                            <th>Afan Oromo</th>
+                            <th>Tigrinya</th>
+                            <th>Audio</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="wordTableBody">
+                        <!-- Words injected by JS -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="expert.js"></script>
+</body>
+</html>
