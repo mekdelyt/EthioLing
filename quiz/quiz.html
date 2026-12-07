@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Time</title>
+    <link rel="stylesheet" href="quiz.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="quiz-page">
+
+  <!-- NAVBAR -->
+  <div class="navbar">
+    <div class="nav-left">
+      <div class="logo">
+        <img src="logo.png" alt="Ethioling Logo" class="logo-img">
+        <span>ETHIOLING</span>
+      </div>
+      <div class="nav-icons">
+        <a href="home.html" class="nav-item"><i class="fa-solid fa-house"></i> Home</a>
+        <a href="lesson.html" class="nav-item"><i class="fa-solid fa-book"></i> Lesson</a>
+        <a href="hub.html" class="nav-item"><i class="fa-solid fa-earth-africa"></i> Hub</a>
+        <a href="dictionary.html" class="nav-item"><i class="fa-solid fa-magnifying-glass"></i> Dictionary</a>
+        <a href="contribute.html" class="nav-item"><i class="fa-solid fa-plus"></i> Contribute</a>
+        <a href="quiz.html" class="nav-item"><i class="fa-solid fa-clipboard-question"></i> Quiz</a>
+        <a href="streak.html" class="nav-item"><i class="fa-solid fa-fire"></i> Streak</a>
+      </div>
+    </div>
+    <div class="signout">sign out</div>
+  </div>
+
+  <!-- QUIZ CONTENT -->
+  <div class="quiz-wrapper">
+    <h1 class="quiz-time">Quiz Time</h1>
+    
+    <!-- Progress Bar -->
+    <div class="progress-container">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+    <p class="question-counter" id="questionCounter">Question 1 of 5</p>
+
+    <p class="instruction">Choose the correct translation for the word below</p>
+
+    <div class="word" id="quizWord"></div>
+
+    <div class="options-grid" id="optionsGrid"></div>
+
+    <!-- Navigation with Back and Next -->
+    <div class="navigation">
+      <button class="nav-btn back-btn" id="backBtn" onclick="previousQuestion()" disabled>Back</button>
+      <button class="nav-btn" id="nextBtn" onclick="nextQuestion()" disabled>Next</button>
+    </div>
+
+    <div class="result-screen" id="resultScreen" style="display: none;">
+      <h2>Quiz Complete! 🎉</h2>
+      <p>You scored <span id="finalScore">0</span> out of 5</p>
+      <button class="nav-btn" onclick="restartQuiz()">Play Again</button>
+    </div>
+  </div>
+
+  <script src="quiz.js"></script>
+</body>
+</html>
