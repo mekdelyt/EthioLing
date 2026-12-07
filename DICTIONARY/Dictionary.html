@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dictionary - Ethioling</title>
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Dictionary CSS -->
+    <link rel="stylesheet" href="dictionary.css">
+</head>
+<body>
+
+    <!-- TOP NAVIGATION -->
+    <div class="top-nav-container">
+        <nav class="top-nav">
+            <div class="logo">
+                <!-- Goes up one folder to find logo.png -->
+                <img src="logo.png" class="logo-img" alt="Ethioling Logo">
+                <span>ETHIOLING</span>
+            </div>
+
+            <div class="nav-links">
+                <!-- Goes up one folder to find other pages -->
+                <a href="index.html" class="nav-item"><i class="fa-solid fa-house"></i> Home</a>
+                <a href="lesson.html" class="nav-item"><i class="fa-solid fa-book"></i> Lesson</a>
+                <a href="hub.html" class="nav-item"><i class="fa-solid fa-earth-africa"></i> Hub</a>
+                <a href="dictionary.html" class="nav-item active"><i class="fa-solid fa-magnifying-glass"></i> Dictionary</a>
+                <a href="contribute.html" class="nav-item"><i class="fa-solid fa-plus"></i> Contribute</a>
+                <a href="quiz.html" class="nav-item"><i class="fa-solid fa-clipboard-question"></i> Quiz</a>
+                <a href="streak.html" class="nav-item"><i class="fa-solid fa-fire"></i> Streak</a>
+            </div>
+
+            <div class="signout" onclick="window.location.href='index.html'">sign out</div>
+        </nav>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="page-container">
+        
+        <!-- Search Bar -->
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search Words, Phrases, and idioms...">
+            <select id="langSelect" class="lang-select">
+                <option>Amharic</option>
+                <option>Afan Oromo</option>
+                <option>Tigrigna</option>
+            </select>
+        </div>
+
+        <!-- Page Title -->
+        <h2 class="page-title">Translation: Dictionary Words – Multilingual Example</h2>
+        
+        <!-- Table -->
+        <div class="table-wrap">
+            <table id="dictionaryTable">
+                <thead>
+                    <tr>
+                        <th>Word</th>
+                        <th>Amharic</th>
+                        <th>Afan Oromo</th>
+                        <th>Tigrinya</th>
+                        <th>Somali</th>
+                        <th>Sidama</th>
+                        <th>Wolayita</th>
+                        <th class="icon-col"></th>
+                        <th class="icon-col"></th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="dictionaryBody">
+                    <!-- Rows injected by dictionary.js -->
+                </tbody>
+            </table>
+        </div>
+        
+        <!-- Highlight Pill -->
+        <div class="highlight-words" id="highlightWords">
+            <span class="words">selam, ameseginalehu, enkoy</span>
+            <button class="close-pill" id="closePill">✖️</button>
+        </div>
+        
+        <!-- Footer -->
+        <div class="footer-note">
+            Translation Dictionary – Ethiopian Languages Example
+        </div>
+    </div>
+
+    <!-- Dictionary JS -->
+    <script src="audio.js"></script>
+<script src="dictionary.js"></script>
+</body>
+</html>
