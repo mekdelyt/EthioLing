@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ethioling Login</title>
+    <link rel="stylesheet" href="LANDSCAPE.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- LEFT SIDE -->
+    <div class="welcome-section">
+        <h1>WELCOME TO ETHIOLING</h1>
+        <div class="logo-box">
+            <img src="brain.png" alt="Ethioling">
+        </div>
+        <p>
+            Learn Ethiopian languages in a fun and easy way.
+            Explore lessons, practice new words, and improve
+            your skills at your own pace. Ethioling makes language
+            learning simple, friendly, and enjoyable for everyone!
+        </p>
+        <button class="start-btn" onclick="focusLogin()">
+            Start Learning Now
+        </button>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="login-section">
+        <div class="login-content">
+            <h2>LOGIN</h2>
+
+            <label>Role</label>
+            <div class="input-box" style="margin-bottom: 15px;">
+                <i class="fa-solid fa-users"></i>
+                <select id="loginRole" style="width: 100%; padding: 12px 12px 12px 42px; border-radius: 8px; border: 1px solid #ccc; outline: none; font-family: 'Poppins', sans-serif;">
+                    <option value="learner">Learner</option>
+                    <option value="expert">Language Expert</option>
+                    <option value="admin">Admin</option>
+                </select>
+            </div>
+
+            <label>Username / Email</label>
+            <div class="input-box">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" id="username" placeholder="Enter username or email">
+            </div>
+
+            <label>Password</label>
+            <div class="input-box">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" id="password" placeholder="Enter password">
+            </div>
+
+            <a class="forgot">FORGOT PASSWORD?</a>
+
+            <button class="login-btn" onclick="handleLogin()">LOGIN</button>
+
+            <p class="signup">
+    Don’t have an account? 
+    <a href="#" class="signup-link" onclick="toggleRegister()">Sign up here</a>
+</p>
+
+<div id="registerForm" class="hidden-form">
+    <h3>Create Account</h3>
+    
+    <label>Username</label>
+    <div class="input-box">
+        <i class="fa-solid fa-user"></i>
+        <input type="text" id="regUsername" placeholder="Choose a username">
+    </div>
+
+    <label>Email</label>
+    <div class="input-box">
+        <i class="fa-solid fa-envelope"></i>
+        <input type="email" id="regEmail" placeholder="your@email.com">
+    </div>
+
+    <label>Password</label>
+    <div class="input-box">
+        <i class="fa-solid fa-lock"></i>
+        <input type="password" id="regPassword" placeholder="Choose a password">
+    </div>
+
+    <button class="login-btn btn-register" onclick="handleRegister()">REGISTER</button>
+</div>
+            
+            <div id="errorMsg" style="color: #e74c3c; text-align: center; margin-top: 10px; font-size: 14px;"></div>
+        </div>
+    </div>
+
+</div>
+
+<script src="LANDSCAPE.JS"></script>
+</body>
+</html>
