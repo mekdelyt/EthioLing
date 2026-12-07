@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Ethioling - Choose Language</title>
+
+  <!-- Icons for navbar -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="LANGUGE.css">
+</head>
+<body>
+
+<!-- ===== NAVBAR (added) ===== -->
+<div class="navbar">
+  <div class="nav-left">
+    <div class="logo">
+  <img src="logo.png" alt="Ethioling Logo" class="logo-img">
+  <span>ETHIOLING</span>
+</div>
+
+
+  <div class="nav-icons">
+      <a href="home.html" class="nav-item">
+  <i class="fa-solid fa-house"></i> Home
+</a>
+
+<a href="lesson.html" class="nav-item">
+  <i class="fa-solid fa-book"></i> Lesson
+</a>
+
+<a href="hub.html" class="nav-item">
+  <i class="fa-solid fa-earth-africa"></i> Hub
+</a>
+
+<a href="dictionary.html" class="nav-item">
+  <i class="fa-solid fa-magnifying-glass"></i> Dictionary
+</a>
+
+<a href="contribute.html" class="nav-item">
+  <i class="fa-solid fa-plus"></i> Contribute
+</a>
+
+<a href="quiz.html" class="nav-item">
+  <i class="fa-solid fa-clipboard-question"></i> Quiz
+</a>
+
+<a href="streak.html" class="nav-item">
+  <i class="fa-solid fa-fire"></i> Streak
+</a>
+
+    </div>
+  </div>
+
+  <div class="signout">sign out</div>
+</div>
+<!-- ===== CONTENT ===== -->
+<div class="page">
+
+  <!-- Currently speaking language (added) -->
+  <div class="top-row">
+    <h2>CURRENTLY SPEAKING LANGUAGE</h2>
+
+    <select id="speakingLanguage" class="language-dropdown">
+      <option value="English" selected>English</option>
+      <option value="Amharic">Amharic</option>
+      <option value="Oromo">Oromo</option>
+      <option value="Tigrinya">Tigrinya</option>
+      <option value="Somali">Somali</option>
+    </select>
+  </div>
+
+  <h1>Which Language Do you want to Learn?</h1>
+
+  <div class="grid">
+
+    <div class="lang-card">
+      <span class="selected-badge">✔ Selected</span>
+      <h3>Amharic</h3>
+      <img src="IMAGES/amharic.png">
+    </div>
+
+    <div class="lang-card">
+      <span class="selected-badge">✔ Selected</span>
+      <h3>Afan Oromo</h3>
+      <img src="IMAGES/oromo.png">
+    </div>
+
+    <div class="lang-card">
+      <span class="selected-badge">✔ Selected</span>
+      <h3>Tigrinya</h3>
+      <img src="IMAGES/tigrinya.png">
+    </div>
+
+    <div class="lang-card">
+      <span class="selected-badge">✔ Selected</span>
+      <h3>Somali</h3>
+      <img src="IMAGES/somali.png">
+    </div>
+
+    <div class="lang-card locked">
+      <span class="status-badge locked-badge">🔒 Locked</span>
+      <h3>Sidama</h3>
+      <img src="IMAGES/sidama.png">
+    </div>
+
+    <div class="lang-card coming-soon">
+      <span class="status-badge soon-badge">🚧 Coming Soon</span>
+      <h3>Wolayta</h3>
+      <img src="IMAGES/Wolayta.png">
+    </div>
+
+  </div>
+</div>
+
+<button id="continueBtn" class="continue-btn" disabled>
+  Continue →
+</button>
+
+<script src="LANGUGE.JS"></script>
+</body>
+</html>
