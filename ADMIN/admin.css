@@ -1,4 +1,4 @@
-* {
+{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -9,8 +9,6 @@ body {
     background-color: #f4f4f4;
     color: #333;
 }
-
-/* NAVBAR */
 .navbar {
     background: #021b3a;
     color: #fff;
@@ -64,8 +62,6 @@ body {
     font-size: 14px; 
     cursor: pointer;
 }
-
-/* PAGE LAYOUT */
 .page-container {
     max-width: 1100px;
     margin: 40px auto;
@@ -84,8 +80,6 @@ body {
 .admin-header p { 
     color: #666; 
 }
-
-/* STATS GRID */
 .stats-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -127,8 +121,6 @@ body {
     color: #666; 
     font-size: 14px; 
 }
-
-/* CARDS */
 .card {
     background: white;
     padding: 25px;
@@ -142,8 +134,6 @@ body {
     margin-bottom: 20px; 
     font-size: 20px; 
 }
-
-/* FORM */
 .form-row {
     display: flex;
     gap: 15px;
@@ -179,7 +169,6 @@ body {
     background: #4a7bc8; 
 }
 
-/* TABLE */
 .table-wrapper { 
     overflow-x: auto; 
 }
@@ -231,8 +220,6 @@ th {
 .btn-delete:hover { 
     background: #ffcdd2; 
 }
-
-/* RESPONSIVE */
 @media (max-width: 768px) {
     .stats-grid { 
         grid-template-columns: 1fr; 
