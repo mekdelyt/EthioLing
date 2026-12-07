@@ -1,0 +1,237 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* NAVBAR */
+.top-nav-container {
+    background: #021b3a;
+    width: 100%;
+}
+
+.top-nav {
+    max-width: 1200px;
+    margin: auto;
+    padding: 14px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    font-weight: bold;
+}
+
+.logo-img {
+    height: 26px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    padding: 5px 10px;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.signout {
+    color: white;
+    border: 1px solid white;
+    padding: 6px 14px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.signout:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* PAGE LAYOUT */
+.page-container {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 40px;
+}
+
+/* Search Bar */
+.search-container {
+    display: flex;
+    margin-bottom: 30px;
+    gap: 10px;
+    align-items: center;
+}
+
+#searchInput {
+    flex: 1;
+    padding: 12px 18px;
+    border: 1px solid #cfd8e3;
+    border-radius: 30px;
+    font-size: 15px;
+    outline: none;
+    background: #f7f9fb;
+}
+
+#searchInput:focus {
+    border-color: #aac8f6;
+}
+
+.lang-select {
+    padding: 10px 12px;
+    border-radius: 20px;
+    border: 1px solid #cfd8e3;
+    background: white;
+    font-size: 15px;
+    outline: none;
+}
+
+/* Page Title */
+.page-title {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+/* Table styling */
+.table-wrap { 
+    overflow-x: auto; 
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+    min-width: 800px;
+}
+
+th, td {
+    padding: 15px 12px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+    white-space: normal;
+    word-break: break-word;
+}
+
+th {
+    background: #f8fbfd;
+    color: #0b3550;
+    font-weight: bold;
+}
+
+tbody tr:hover { 
+    cursor: pointer; 
+    background-color: #f0f7ff;
+}
+
+/* Action cells */
+.save-cell, .share-cell { text-align: center; width: 50px; }
+.icon-col { width: 50px; }
+
+.save-cell button, .share-cell button {
+    background: transparent;
+    border: none;
+    font-size: 1.05rem;
+    cursor: pointer;
+    color: #7f8c8d;
+}
+
+.share-btn { color: #0b3550; }
+
+.save-cell svg, .share-cell svg {
+    width: 18px;
+    height: 18px;
+    vertical-align: middle;
+    stroke: currentColor;
+}
+
+/* Badges */
+.badge {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.85rem;
+    display: inline-block;
+    text-align: center;
+}
+
+.badge.reviewed { background-color: #a3d9a5; color: #0b3550; }
+.badge.pending { background-color: #fff3b0; color: #0b3550; }
+
+/* Highlight Pill */
+.highlight-words {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin: 30px auto;
+    padding: 14px 28px;
+    background-color: #d0e2ff;
+    color: #0b3550;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.12);
+}
+
+.highlight-words .close-pill {
+    background-color: #ff6b6b;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 26px;
+    height: 26px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.highlight-words .close-pill:hover { background-color: #e74c3c; }
+
+/* Footer */
+.footer-note {
+    margin-top: 30px;
+    text-align: center;
+    color: #7f8c8d;
+    font-style: italic;
+    font-size: 14px;
+    padding-bottom: 30px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .top-nav { flex-direction: column; gap: 15px; padding: 15px; }
+    .nav-links { flex-wrap: wrap; justify-content: center; gap: 10px; }
+    .page-container { padding: 0 20px; }
+    .search-container { flex-direction: column; }
+    #searchInput, .lang-select { width: 100%; }
+}
