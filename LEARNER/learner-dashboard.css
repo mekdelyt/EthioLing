@@ -9,8 +9,6 @@ body {
     background: #f3f6fc;
     color: #1e293b;
 }
-
-/* HEADER */
 header {
     background: #1e4c8a;
     color: white;
@@ -42,8 +40,6 @@ nav a {
 nav a:hover {
     color: #ffcf70;
 }
-
-/* WELCOME */
 .welcome {
     background: #1e4c8a;
     color: white;
@@ -54,8 +50,6 @@ nav a:hover {
     font-size: 35px;
     margin-bottom: 15px;
 }
-
-/* PROGRESS */
 .progress {
     display: flex;
     gap: 20px;
@@ -89,8 +83,6 @@ nav a:hover {
     height: 12px;
     border-radius: 10px;
 }
-
-/* LANGUAGE SECTION */
 .language-section {
     text-align: center;
     padding: 40px 6%;
@@ -108,8 +100,6 @@ nav a:hover {
     margin: 35px 0;
     flex-wrap: wrap;
 }
-
-/* LANGUAGE CARDS */
 .language-card {
     background: white;
     padding: 30px 20px;
@@ -139,8 +129,6 @@ nav a:hover {
     margin-bottom: 20px;
     color: #64748b;
 }
-
-/* BUTTONS */
 .select-btn,
 .action-btn {
     display: inline-block;
@@ -176,8 +164,6 @@ nav a:hover {
 .selected-language {
     margin-top: 25px;
 }
-
-/* QUICK LINKS */
 .quick-links {
     padding: 40px 6%;
     display: flex;
@@ -205,16 +191,12 @@ nav a:hover {
 .quick-card p {
     margin-bottom: 20px;
 }
-
-/* FOOTER */
 footer {
     background: #0b2c4d;
     color: white;
     text-align: center;
     padding: 25px;
 }
-
-/* RESPONSIVE */
 @media (max-width: 768px) {
 
     header {
