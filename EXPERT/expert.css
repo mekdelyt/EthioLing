@@ -9,8 +9,6 @@ body {
     background: #f4f4f4;
     color: #333;
 }
-
-/* NAVBAR */
 .navbar {
     background: #021b3a;
     color: white;
@@ -65,8 +63,6 @@ nav a.active {
     border-radius: 20px;
     font-size: 14px;
 }
-
-/* PAGE */
 .page-container {
     max-width: 1100px;
     margin: 40px auto;
@@ -85,8 +81,6 @@ nav a.active {
 .page-heading p {
     color: #666;
 }
-
-/* CARDS */
 .card {
     background: white;
     padding: 25px;
@@ -100,8 +94,6 @@ nav a.active {
     margin-bottom: 20px;
     font-size: 20px;
 }
-
-/* FORM */
 .form-row {
     display: flex;
     gap: 15px;
@@ -144,8 +136,6 @@ nav a.active {
 .btn-add:hover {
     background: #4a7bc8;
 }
-
-/* TABLE */
 .table-wrapper {
     overflow-x: auto;
 }
@@ -168,8 +158,6 @@ th {
     font-size: 14px;
     background: #f8faff;
 }
-
-/* RESPONSIVE */
 @media (max-width: 768px) {
 
     .navbar {
