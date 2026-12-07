@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Language Expert Dashboard - Ethioling</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="expert.css">
+</head>
+
+<style>
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body { background-color: #f4f4f4; color: #333; }
+
+.navbar {
+    background: #021b3a; color: #fff; padding: 12px 30px;
+    display: flex; justify-content: space-between; align-items: center;
+}
+.nav-left { display: flex; align-items: center; gap: 40px; }
+.logo { display: flex; align-items: center; gap: 8px; font-weight: bold; }
+.logo-img { height: 26px; }
+.nav-icons { display: flex; gap: 25px; }
+.nav-item {
+    color: #fff; text-decoration: none; display: flex; align-items: center; gap: 6px;
+    padding: 5px 10px; border-radius: 6px; transition: 0.2s;
+}
+.nav-item:hover, .nav-item.active { background-color: rgba(255, 255, 255, 0.15); }
+.signout { border: 1px solid #fff; padding: 6px 16px; border-radius: 18px; font-size: 14px; cursor: pointer; }
+
+.page-container { max-width: 1100px; margin: 40px auto; padding: 0 20px; }
+.admin-header { margin-bottom: 30px; }
+.admin-header h1 { color: #011C40; margin-bottom: 5px; }
+.admin-header p { color: #666; }
+
+.card { background: white; padding: 25px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); margin-bottom: 30px; }
+.card h2 { color: #011C40; margin-bottom: 20px; font-size: 20px; }
+
+.form-row { display: flex; gap: 15px; flex-wrap: wrap; margin-bottom: 15px; }
+.form-row input[type="text"] {
+    flex: 1; min-width: 150px; padding: 12px; border: 1px solid #ddd;
+    border-radius: 8px; font-size: 15px; outline: none;
+}
+.form-row input[type="text"]:focus { border-color: #5b8bd9; }
+
+.audio-row { align-items: center; justify-content: space-between; }
+.file-input { font-size: 14px; }
+
+.btn-add {
+    padding: 12px 25px; background: #5b8bd9; color: white; border: none;
+    border-radius: 8px; font-weight: bold; cursor: pointer; transition: 0.2s;
+}
+.btn-add:hover { background: #4a7bc8; }
+
+.table-wrapper { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 15px; text-align: left; border-bottom: 1px solid #eee; }
+th { color: #666; font-weight: 600; font-size: 14px; }
+
+.btn-audio {
+    background: #e8f4fd; color: #1e3a8a; border: none;
+    padding: 8px 12px; border-radius: 6px; cursor: pointer; transition: 0.2s;
+}
+.btn-audio:hover { background: #d0e7fb; }
+
+.btn-delete { background: #ffebee; color: #c62828; border: none; padding: 8px 12px; border-radius: 6px; cursor: pointer; }
+.btn-delete:hover { background: #ffcdd2; }
+
+@media (max-width: 768px) {
+    .nav-left { flex-direction: column; gap: 10px; }
+    .form-row { flex-direction: column; }
+    .btn-add { width: 100%; }
+}
+</style>
+<body>
+
+    <!-- TOP NAVIGATION -->
+    <div class="navbar">
+        <div class="nav-left">
+            <div class="logo">
+                <img src="../logo.png" alt="Ethioling Logo" class="logo-img">
+                <span>ETHIOLING EXPERT</span>
+            </div>
+            <div class="nav-icons">
+                <a href="../home.html" class="nav-item"><i class="fa-solid fa-house"></i> Home</a>
+                <a href="expert.html" class="nav-item active"><i class="fa-solid fa-graduation-cap"></i> Expert Panel</a>
+            </div>
+        </div>
+        <div class="signout" onclick="window.location.href='../index.html'">sign out</div>
+    </div>
+
+    <div class="page-container">
+        
+        <div class="admin-header">
+            <h1>📚 Language Expert Dashboard</h1>
+            <p>Manage dictionary words and upload audio pronunciations.</p>
+        </div>
+
+        <div class="card">
+            <h2>➕ Add New Dictionary Word</h2>
+            <form id="addWordForm" onsubmit="handleAddWord(event)">
+                <div class="form-row">
+                    <input type="text" id="wordEnglish" placeholder="English Word" required>
+                    <input type="text" id="wordAmharic" placeholder="Amharic (አማርኛ)" required>
+                    <input type="text" id="wordOromo" placeholder="Afan Oromo" required>
+                    <input type="text" id="wordTigrinya" placeholder="Tigrinya" required>
+                </div>
+                <div class="form-row audio-row">
+                    <input type="file" id="audioUpload" accept="audio/*" class="file-input">
+                    <button type="submit" class="btn-add">Save Word</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="card">
+            <h2>📖 Manage Dictionary Knowledge</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>English</th>
+                            <th>Amharic</th>
+                            <th>Afan Oromo</th>
+                            <th>Tigrinya</th>
+                            <th>Audio</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="wordTableBody">
+                
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="expert.js"></script>
+</body>
+</html>
