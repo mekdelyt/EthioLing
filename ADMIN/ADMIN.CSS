@@ -11,7 +11,7 @@ body {
     text-transform: uppercase;
 }
 
-/* NAVBAR */
+
 .navbar {
     background: #021b3a;
     color: #fff;
@@ -73,7 +73,7 @@ body {
     background-color: rgba(255, 255, 255, 0.15);
 }
 
-/* PAGE LAYOUT */
+
 .page-container {
     max-width: 1100px;
     margin: 40px auto;
@@ -93,7 +93,7 @@ body {
     color: #666; 
 }
 
-/* STATS GRID */
+
 .stats-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -136,7 +136,7 @@ body {
     font-size: 14px; 
 }
 
-/* CARDS */
+
 .card {
     background: white;
     padding: 25px;
@@ -151,7 +151,7 @@ body {
     font-size: 20px; 
 }
 
-/* FORM */
+
 .form-row {
     display: flex;
     gap: 15px;
@@ -194,7 +194,7 @@ body {
     background: #4a7bc8; 
 }
 
-/* TABLE */
+
 .table-wrapper { 
     overflow-x: auto; 
 }
@@ -254,7 +254,7 @@ tbody tr:hover {
     background: #ffcdd2; 
 }
 
-/* RESPONSIVE */
+
 @media (max-width: 768px) {
     .stats-grid { 
         grid-template-columns: 1fr; 
