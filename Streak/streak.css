@@ -1,0 +1,239 @@
+/* --- BASE STYLES --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* --- NAVBAR --- */
+.navbar {
+    background: #021b3a;
+    color: #fff;
+    padding: 12px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo-img { height: 26px; }
+
+.nav-icons {
+    display: flex;
+    gap: 25px;
+    font-size: 15px;
+}
+
+.nav-item {
+    color: #fff;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 10px;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.nav-item:hover, .nav-item.active {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.signout {
+    border: 1px solid #fff;
+    padding: 6px 16px;
+    border-radius: 18px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* --- PAGE LAYOUT --- */
+.page-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+/* --- CARDS --- */
+.card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* --- STREAK SECTION --- */
+.streak-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.streak-header h2 {
+    color: #011C40;
+    font-size: 24px;
+}
+
+.streak-badge {
+    background: #ff5fa2;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.motivation {
+    color: #666;
+    font-style: italic;
+    margin-bottom: 25px;
+    font-size: 15px;
+}
+
+.calendar-header h3 {
+    color: #011C40;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.day-cell {
+    aspect-ratio: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #f0f4f8;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #555;
+    transition: 0.3s;
+}
+
+.day-cell.active {
+    background: #e8f4fd;
+    color: #1e3a8a;
+    font-weight: bold;
+    border: 2px solid #5b8bd9;
+}
+
+/* --- LEADERBOARD SECTION --- */
+.leaderboard-section h2 {
+    color: #011C40;
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.leaderboard-list {
+    list-style: none;
+}
+
+.leaderboard-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    font-size: 16px;
+}
+
+.leaderboard-list li:last-child {
+    border-bottom: none;
+}
+
+.leaderboard-list li.you {
+    background-color: #e8f4fd;
+    border-radius: 10px;
+    font-weight: bold;
+    color: #1e3a8a;
+    border-bottom: none;
+}
+
+.leaderboard-list li .rank {
+    font-weight: bold;
+    color: #5b8bd9;
+    width: 30px;
+}
+
+.leaderboard-list li .name {
+    flex: 1;
+    margin-left: 10px;
+}
+
+.leaderboard-list li .score {
+    font-weight: bold;
+    color: #011C40;
+}
+
+/* --- BUTTON --- */
+.btn-primary {
+    width: 100%;
+    padding: 15px;
+    background: #5b8bd9;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-primary:hover {
+    background: #4a7bc8;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+    .nav-left {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .nav-icons {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
