@@ -15,8 +15,6 @@ body {
     background-color: #f4f4f4;
     color: #333;
 }
-
-/* NAVBAR */
 .navbar {
     background: #021b3a;
     color: white;
@@ -71,8 +69,6 @@ body {
     color: white;
     text-decoration: none;
 }
-
-/* PAGE */
 .page-container {
     max-width: 1100px;
     margin: 40px auto;
@@ -91,8 +87,6 @@ body {
 .admin-header p {
     color: #666;
 }
-
-/* STATISTICS */
 .stats-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -142,8 +136,6 @@ body {
     color: #666;
     font-size: 14px;
 }
-
-/* CARDS */
 .card {
     background: white;
     padding: 25px;
@@ -157,8 +149,6 @@ body {
     margin-bottom: 20px;
     font-size: 20px;
 }
-
-/* FORM */
 .form-row {
     display: flex;
     gap: 15px;
@@ -194,8 +184,6 @@ body {
 .btn-add:hover {
     background: #4a7bc8;
 }
-
-/* TABLE */
 .table-wrapper {
     overflow-x: auto;
 }
@@ -242,8 +230,6 @@ th {
     border-radius: 6px;
     cursor: pointer;
 }
-
-/* RESPONSIVE */
 @media (max-width: 768px) {
     .stats-grid {
         grid-template-columns: 1fr;
@@ -267,12 +253,9 @@ th {
     <title>ETHIOLING Admin Dashboard</title>
     <link rel="stylesheet" href="admin.css">
 
-    <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-
-    <!-- NAVBAR -->
     <div class="navbar">
         <div class="nav-left">
             <div class="logo">
@@ -293,16 +276,12 @@ th {
 
         <a href="../index.html" class="signout">Sign Out</a>
     </div>
-
-    <!-- MAIN CONTENT -->
     <div class="page-container">
 
         <div class="admin-header">
             <h1>⚙️ Admin Dashboard</h1>
             <p>Manage users, experts, and platform data.</p>
         </div>
-
-        <!-- STATISTICS -->
         <div class="stats-grid">
 
             <div class="stat-card">
@@ -336,8 +315,6 @@ th {
             </div>
 
         </div>
-
-        <!-- CREATE USER -->
         <div class="card">
             <h2>➕ Create New User</h2>
 
@@ -358,8 +335,6 @@ th {
                 </div>
             </form>
         </div>
-
-        <!-- MANAGE USERS -->
         <div class="card">
             <h2>👥 Manage Users</h2>
 
