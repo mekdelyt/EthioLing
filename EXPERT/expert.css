@@ -9,8 +9,6 @@ body {
     background: #f4f4f4;
     color: #333;
 }
-
-/* NAVBAR */
 .navbar {
     background: #021b3a;
     color: white;
@@ -72,8 +70,6 @@ nav a.active {
 .header p {
     color: #666;
 }
-
-/* CARDS */
 .card {
     background: white;
     padding: 25px;
@@ -87,8 +83,6 @@ nav a.active {
     margin-bottom: 20px;
     font-size: 20px;
 }
-
-/* FORM */
 .form-row {
     display: flex;
     gap: 15px;
@@ -128,8 +122,6 @@ nav a.active {
 .btn-add:hover {
     background: #4a7bc8;
 }
-
-/* TABLE */
 .table-wrapper {
     overflow-x: auto;
 }
@@ -152,8 +144,6 @@ th {
     font-size: 14px;
     background: #f8faff;
 }
-
-/* DELETE BUTTON */
 .btn-delete {
     background: #ffebee;
     color: #c62828;
@@ -166,8 +156,6 @@ th {
 .btn-delete:hover {
     background: #ffcdd2;
 }
-
-/* RESPONSIVE */
 @media (max-width: 768px) {
 
     .navbar {
