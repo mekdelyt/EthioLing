@@ -1,0 +1,126 @@
+<div class="logo">
+            📚 ETHIOLING EXPERT
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="expert.html" class="active">Expert Panel</a>
+        </nav>
+
+        <a href="index.html" class="signout">Sign Out</a>
+
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="container">
+
+        <div class="header">
+            <h1>📚 Language Expert Dashboard</h1>
+            <p>Manage dictionary words and upload audio pronunciations.</p>
+        </div>
+
+        <!-- ADD WORD -->
+        <div class="card">
+
+            <h2>➕ Add New Dictionary Word</h2>
+
+            <form>
+
+                <div class="form-row">
+
+                    <input type="text"
+                           placeholder="English Word"
+                           required>
+
+                    <input type="text"
+                           placeholder="Amharic (አማርኛ)"
+                           required>
+
+                    <input type="text"
+                           placeholder="Afan Oromo"
+                           required>
+
+                    <input type="text"
+                           placeholder="Tigrinya"
+                           required>
+
+                </div>
+
+                <div class="form-row">
+
+                    <input type="file" accept="audio/*">
+
+                    <button type="button" class="btn-add">
+                        Save Word
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+        <!-- DICTIONARY TABLE -->
+        <div class="card">
+
+            <h2>📖 Manage Dictionary Knowledge</h2>
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>English</th>
+                            <th>Amharic</th>
+                            <th>Afan Oromo</th>
+                            <th>Tigrinya</th>
+                            <th>Audio</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Hello</td>
+                            <td>ሰላም</td>
+                            <td>Akkam</td>
+                            <td>ሰላም</td>
+                            <td>No Audio</td>
+                            <td>
+                                <button class="delete-btn" type="button">
+                                    Delete
+                                </button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Thank You</td>
+                            <td>አመሰግናለሁ</td>
+                            <td>Galatoomi</td>
+                            <td>የቐንየለይ</td>
+                            <td>No Audio</td>
+                            <td>
+                                <button class="delete-btn" type="button">
+                                    Delete
+                                </button>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer">
+        ETHIOLING Language Learning System
+    </div>
+
+</body>
+</html>
