@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Streak & Leaderboard - Ethioling</title>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="streak.css">
+</head>
+<body>
+    <!-- TOP NAVIGATION  -->
+    <div class="navbar">
+        <div class="nav-left">
+            <div class="logo">
+                <img src="logo.png" alt="Ethioling Logo" class="logo-img">
+                <span>ETHIOLING</span>
+            </div>
+            <div class="nav-icons">
+                <a href="home.html" class="nav-item"><i class="fa-solid fa-house"></i> Home</a>
+                <a href="lesson.html" class="nav-item"><i class="fa-solid fa-book"></i> Lesson</a>
+                <a href="hub.html" class="nav-item"><i class="fa-solid fa-earth-africa"></i> Hub</a>
+                <a href="dictionary.html" class="nav-item"><i class="fa-solid fa-magnifying-glass"></i> Dictionary</a>
+                <a href="contribute.html" class="nav-item"><i class="fa-solid fa-plus"></i> Contribute</a>
+                <a href="quiz.html" class="nav-item"><i class="fa-solid fa-clipboard-question"></i> Quiz</a>
+                <a href="streak.html" class="nav-item active"><i class="fa-solid fa-fire"></i> Streak</a>
+            </div>
+        </div>
+        <div class="signout">sign out</div>
+    </div>
+    <!-- MAIN CONTENT -->
+    <div class="page-container">
+        
+        <div class="dashboard-grid">
+        
+            <!-- LEFT SIDE: STREAK CALENDAR -->
+            <div class="card streak-section">
+                <div class="streak-header">
+                    <h2>🔥 Your Streak</h2>
+                    <div class="streak-badge"><span id="streakCount">10</span> Days</div>
+                </div>
+                <p class="motivation">Don’t break the streak! Just 5 minutes today keeps it alive.</p>
+                
+                <div class="calendar-header">
+                    <h3>This Month</h3>
+                </div>
+                <div class="calendar-grid" id="calendarGrid">
+                  
+                </div>
+
+                <button class="btn-primary" onclick="markTodayDone()">
+                    Mark Today as Done
+                </button>
+            </div>
+
+            <!-- RIGHT SIDE: LEADERBOARD -->
+            <div class="card leaderboard-section">
+                <h2>🏆 Top Learners</h2>
+                <p class="subtitle">See how you rank among other students.</p>
+                
+                <ul class="leaderboard-list" id="leaderboardList">
+                   
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="streak.js"></script>
+</body>
+</html>
