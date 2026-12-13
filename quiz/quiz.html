@@ -1,63 +1,302 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Quiz Time</title>
-    <link rel="stylesheet" href="quiz.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz Time</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      background-color: #f4f4f4;
+      color: #111111;
+    }
+    body.quiz-page {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .navbar {
+      background: #021b3a;
+      color: #ffffff;
+      padding: 12px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      flex-shrink: 0;
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 48px;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: bold;
+    }
+
+    .logo-img {
+      height: 26px;
+      width: auto;
+    }
+
+    .nav-icons {
+      display: flex;
+      gap: 22px;
+      font-size: 16px;
+      flex-wrap: wrap;
+    }
+
+    .nav-item {
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    .nav-item i {
+      margin-right: 8px;
+    }
+
+    .nav-item:hover {
+      color: #ff9800;
+    }
+
+    .signout {
+      color: #ffffff;
+      text-decoration: none;
+      border: 1px solid #ffffff;
+      padding: 6px 16px;
+      border-radius: 18px;
+      font-size: 14px;
+    }
+
+    .signout:hover {
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    .quiz-wrapper {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      max-width: 900px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .quiz-time {
+      font-size: 40px;
+      color: #011c40;
+      margin-bottom: 10px;
+    }
+
+    .progress-container {
+      width: 100%;
+      height: 10px;
+      background-color: #e0e0e0;
+      border-radius: 10px;
+      margin-bottom: 10px;
+      overflow: hidden;
+    }
+
+    .progress-bar {
+      height: 100%;
+      background-color: #5b8bd9;
+      width: 20%;
+    }
+
+    .question-counter {
+      font-size: 16px;
+      color: #555555;
+      margin-bottom: 15px;
+    }
+
+    .instruction {
+      font-size: 20px;
+      color: #444444;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .word {
+      background-color: #ff5fa2;
+      color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 10px 20px;
+      border-radius: 15px;
+      font-size: 24px;
+      margin-bottom: 20px;
+      width: 300px;
+      height: 70px;
+      position: relative;
+    }
+
+    .speaker-icon {
+      position: absolute;
+      right: 20px;
+      font-size: 22px;
+      color: #ffffff;
+    }
+
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+      width: 100%;
+      max-width: 700px;
+      margin-bottom: 30px;
+    }
+
+    .option-btn {
+      padding: 15px;
+      font-size: 18px;
+      border-radius: 12px;
+      border: 2px solid #dddddd;
+      background-color: #fde4ee;
+      color: #111111;
+      transition: 0.2s;
+    }
+
+    .option-btn:hover {
+      background-color: #f9c9dd;
+    }
+
+    .option-btn.correct {
+      background-color: #4caf50;
+      color: #ffffff;
+      border-color: #4caf50;
+    }
+
+    .option-btn.wrong {
+      background-color: #f44336;
+      color: #ffffff;
+      border-color: #f44336;
+    }
+
+    .navigation {
+      display: flex;
+      justify-content: space-between;
+      width: 100%;
+      max-width: 700px;
+      margin-top: 10px;
+    }
+
+    .nav-btn {
+      background-color: #5b8bd9;
+      color: #ffffff;
+      border: none;
+      padding: 12px 35px;
+      border-radius: 12px;
+      font-size: 18px;
+      transition: 0.2s;
+    }
+
+    .nav-btn:hover {
+      background-color: #4a7bc8;
+    }
+
+    .back-btn {
+      background-color: #95a5a6;
+    }
+
+    .back-btn:hover {
+      background-color: #7f8c8d;
+    }
+      
+    .result-screen {
+      text-align: center;
+      padding: 40px;
+      margin-top: 24px;
+      background-color: #ffffff;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      width: 100%;
+      max-width: 500px;
+    }
+
+    .result-screen h2 {
+      color: #011c40;
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .result-screen p {
+      font-size: 22px;
+      margin-bottom: 25px;
+    }
+
+    .final-score {
+      font-weight: bold;
+      color: #5b8bd9;
+      font-size: 28px;
+    }
+  </style>
 </head>
 <body class="quiz-page">
-
-  <!-- NAVBAR -->
-  <div class="navbar">
+  <header class="navbar">
     <div class="nav-left">
       <div class="logo">
-        <img src="logo.png" alt="Ethioling Logo" class="logo-img">
+        <img src="logo.png" alt="Ethioling Logo" class="logo-img" />
         <span>ETHIOLING</span>
       </div>
-      <div class="nav-icons">
-        <a href="home.html" class="nav-item"><i class="fa-solid fa-house"></i> Home</a>
+      <nav class="nav-icons">
+        <a href="languge.html" class="nav-item"><i class="fa-solid fa-house"></i> Home</a>
         <a href="lesson.html" class="nav-item"><i class="fa-solid fa-book"></i> Lesson</a>
-        <a href="hub.html" class="nav-item"><i class="fa-solid fa-earth-africa"></i> Hub</a>
+        <a href="hub/hub.html" class="nav-item"><i class="fa-solid fa-earth-africa"></i> Hub</a>
         <a href="dictionary.html" class="nav-item"><i class="fa-solid fa-magnifying-glass"></i> Dictionary</a>
         <a href="contribute.html" class="nav-item"><i class="fa-solid fa-plus"></i> Contribute</a>
         <a href="quiz.html" class="nav-item"><i class="fa-solid fa-clipboard-question"></i> Quiz</a>
         <a href="streak.html" class="nav-item"><i class="fa-solid fa-fire"></i> Streak</a>
-      </div>
+      </nav>
     </div>
-    <div class="signout">sign out</div>
-  </div>
+    <a href="landscape/login.html" class="signout">Sign out</a>
+  </header>
 
-  <!-- QUIZ CONTENT -->
-  <div class="quiz-wrapper">
+  <main class="quiz-wrapper">
     <h1 class="quiz-time">Quiz Time</h1>
-    
-    <!-- Progress Bar -->
     <div class="progress-container">
       <div class="progress-bar" id="progressBar"></div>
     </div>
     <p class="question-counter" id="questionCounter">Question 1 of 5</p>
+    <p class="instruction">Pick the right meaning for the word below</p>
+    <div class="word" id="quizWord">
+      <span>ሰላም</span>
+      <i class="fa-solid fa-volume-high speaker-icon"></i>
+    </div>
 
-    <p class="instruction">Choose the correct translation for the word below</p>
+    <div class="options-grid" id="optionsGrid">
+      <button type="button" class="option-btn">Hello</button>
+      <button type="button" class="option-btn">Thank you</button>
+      <button type="button" class="option-btn">Water</button>
+      <button type="button" class="option-btn">Goodbye</button>
+    </div>
 
-    <div class="word" id="quizWord"></div>
-
-    <div class="options-grid" id="optionsGrid"></div>
-
-    <!-- Navigation with Back and Next -->
     <div class="navigation">
-      <button class="nav-btn back-btn" id="backBtn" onclick="previousQuestion()" disabled>Back</button>
-      <button class="nav-btn" id="nextBtn" onclick="nextQuestion()" disabled>Next</button>
+      <button type="button" class="nav-btn back-btn" id="backBtn">Back</button>
+      <button type="button" class="nav-btn" id="nextBtn">Next</button>
     </div>
 
-    <div class="result-screen" id="resultScreen" style="display: none;">
-      <h2>Quiz Complete! 🎉</h2>
-      <p>You scored <span id="finalScore">0</span> out of 5</p>
-      <button class="nav-btn" onclick="restartQuiz()">Play Again</button>
+    <div class="result-screen" id="resultScreen">
+      <h2>Quiz Done! 😍🎉</h2>
+      <p>You got <span id="finalScore" class="final-score">0</span> out of 5</p>
+      <button type="button" class="nav-btn">Play Again</button>
     </div>
-  </div>
-
-  <script src="quiz.js"></script>
+  </main>
 </body>
 </html>
