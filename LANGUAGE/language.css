@@ -10,7 +10,6 @@ body {
   color: #111;
 }
 
-/* ===== NAVBAR ===== */
 .navbar {
   background: #021b3a;
   color: #fff;
@@ -39,7 +38,7 @@ body {
 }
 
 .logo-img {
-  height: 26px;      /* controls logo size */
+  height: 26px;      
   width: auto;
   object-fit: contain;
 }
@@ -55,14 +54,12 @@ body {
 .nav-item i {
   margin-right: 8px;
 }
-/* Navbar link reset */
+
 .nav-item{
   color: #fff;
   text-decoration: none;
   cursor: pointer;
 }
-
-
 
 .signout {
   border: 1px solid #fff;
@@ -73,12 +70,11 @@ body {
 .logout:hover {
   background: rgba(255, 255, 255, 0.1); /* optional: subtle hover effect */
 }
-/* ===== PAGE ===== */
+
 .page {
   padding: 20px 60px;
 }
 
-/* ===== CURRENT LANGUAGE ROW ===== */
 .top-row {
   display: flex;
   justify-content: space-between;
@@ -97,8 +93,6 @@ body {
   margin-right: 170px;
   cursor: pointer;
 }
-
-/* ===== TITLE ===== */
 .page h1 {
   font-size: 24px;
   margin: 30px 0;
@@ -106,7 +100,7 @@ body {
 .page h2{
   font-size: 44px;
 }
-/* ===== GRID ===== */
+
 .grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -114,7 +108,6 @@ body {
   max-width: 900px;
 }
 
-/* ===== LANGUAGE CARD ===== */
 .lang-card {
   background-color: #D5DAE1;
   border-radius: 40px;
@@ -147,7 +140,6 @@ body {
   width: 150px;
 }
 
-/* ===== SELECTED ===== */
 .selected-badge {
   position: absolute;
   top: 12px;
@@ -168,8 +160,6 @@ body {
 .lang-card.selected .selected-badge {
   display: block;
 }
-
-/* ===== STATUS ===== */
 .status-badge {
   position: absolute;
   top: 12px;
@@ -203,7 +193,7 @@ body {
   transform: none;
   box-shadow: none;
 }
-/* ===== CONTINUE BUTTON ===== */
+
 .continue-btn {
   position: fixed;
   bottom: 20px;
@@ -222,7 +212,6 @@ body {
   z-index: 1000;
 }
 
-/* Active state */
 .continue-btn.active {
   background: #051f5c;
   color: #fff;
@@ -235,7 +224,6 @@ body {
 }
 @media (max-width: 767px) {
 
-  /* NAVBAR */
   .navbar {
     flex-direction: column;
     align-items: flex-start;
@@ -257,7 +245,7 @@ body {
     align-self: flex-end;
   }
 
-  /* PAGE */
+  
   .page {
     padding: 20px;
   }
@@ -281,7 +269,7 @@ body {
     font-size: 18px;
   }
 
-  /* GRID */
+  
   .grid {
     grid-template-columns: 1fr;
     max-width: 100%;
@@ -298,7 +286,6 @@ body {
     width: 120px;
   }
 
-  /* CONTINUE BUTTON */
   .continue-btn {
     right: 20px;
     left: 20px;
