@@ -15,7 +15,7 @@ body {
   height: 100vh;
 }
 
-/* LEFT SIDE */
+
 .welcome-section {
   width: 50%;
   height: 100%;
@@ -62,7 +62,6 @@ body {
   transform: scale(1.05);
 }
 
-/* RIGHT SIDE */
 .login-section {
   width: 50%;
   height: 100%;
@@ -163,7 +162,7 @@ body {
   text-decoration: underline;
 }
 
-/* RESPONSIVE */
+
 @media (max-width: 768px) {
   .container {
     flex-direction: column;
@@ -172,10 +171,7 @@ body {
   .welcome-section, .login-section {
     width: 100%;
     height: auto;
-    padding: 40px 20px;
-  }
-}
-/* --- REGISTRATION FORM STYLES --- */
+    padding: 40px;
 .hidden-form {
     display: none;
     margin-top: 20px;
