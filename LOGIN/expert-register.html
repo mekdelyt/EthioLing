@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expert Registration - EthioLing</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Ethio<span>Ling</span></div>
+
+        <nav>
+            <a href="../LANDSCAPE/index.html">Home</a>
+            <a href="expert-login.html">Login</a>
+        </nav>
+    </header>
+
+   
+    <main>
+        <div class="login-container">
+
+            <h2>Expert Registration</h2>
+
+            <p class="description">
+                Apply to become a language expert.
+            </p>
+
+            <form action="expert-login.html" method="get">
+
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" name="fullname"
+                       placeholder="Enter your full name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
+
+                <label for="language">Language</label>
+                <select id="language" name="language" required>
+                    <option value="">Choose a language</option>
+                    <option value="Amharic">Amharic</option>
+                    <option value="Afaan Oromo">Afaan Oromo</option>
+                    <option value="Tigrinya">Tigrinya</option>
+                    <option value="Somali">Somali</option>
+                </select>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password"
+                       placeholder="Create a password" required>
+
+                <label for="confirm-password">Confirm Password</label>
+                <input type="password" id="confirm-password"
+                       name="confirm-password"
+                       placeholder="Confirm your password" required>
+
+                <button type="submit">Submit Application</button>
+
+            </form>
+
+            <p class="register">
+                Already registered?
+                <a href="expert-login.html">Login here</a>
+            </p>
+
+            <p class="back">
+                <a href="login.html">Back to Role Selection</a>
+            </p>
+
+        </div>
+    </main>
+
+    
+    <footer>
+        <p>&copy; 2026 EthioLing. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
