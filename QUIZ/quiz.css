@@ -1,0 +1,171 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body {
+    margin: 0;
+    background-color: #F5F5F5;
+}
+header {
+    background-color: #C62828;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header h2 {
+    margin: 0;
+}
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+header nav a:hover {
+    color: #FFD740;
+}
+
+.sidebar {
+    background-color: #B71C1C;
+    width: 220px;
+    height: 100vh;
+    position: fixed;
+    padding: 25px 15px;
+    color: white;
+}
+
+.sidebar h3 {
+    color: #FFD740;
+    margin-bottom: 25px;
+}
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background-color: #FFD740;
+    color: #333333;
+}
+
+main {
+    margin-left: 240px;
+    padding: 30px;
+    max-width: 100%;
+}
+
+main h1 {
+    color: #C62828;
+}
+
+.intro {
+    color: #555555;
+    line-height: 1.6;
+}
+
+.quiz-info {
+    background-color: white;
+    padding: 20px;
+    margin-top: 25px;
+    border-left: 5px solid #FFD740;
+    border-radius: 8px;
+}
+
+.quiz-info h2 {
+    color: #2E7D32;
+}
+
+.quiz-container {
+    background-color: white;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 8px;
+}
+
+.question {
+    padding: 20px;
+    border-bottom: 1px solid #DDDDDD;
+}
+
+.question h3 {
+    color: #C62828;
+    margin-bottom: 15px;
+}
+
+.question label {
+    display: block;
+    padding: 10px;
+    margin: 8px 0;
+    background-color: #F5F5F5;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.question label:hover {
+    background-color: #FFF3C4;
+}
+
+.question input {
+    margin-right: 10px;
+}
+button {
+    background-color: #2E7D32;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #1B5E20;
+}
+
+.result {
+    background-color: white;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 8px;
+    border-left: 5px solid #2E7D32;
+}
+
+.result h2 {
+    color: #2E7D32;
+}
+@media screen and (max-width: 700px) {
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: static;
+    }
+
+    main {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    header nav a {
+        margin: 0 8px;
+    }
+
+    .quiz-container {
+        padding: 15px;
+    }
+    .question {
+        padding: 15px 5px;
+    }
+}
