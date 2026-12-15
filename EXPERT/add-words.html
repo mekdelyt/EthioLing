@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Words - EthioLing</title>
+    <link rel="stylesheet" href="expert.css">
+</head>
+<body>
+
+    <header>
+        <h2>EthioLing</h2>
+        <a href="../LANDSCAPE/index.html">Home</a>
+    </header>
+
+    <div class="sidebar">
+        <h3>Expert Panel</h3>
+        <a href="expert.html">Dashboard</a>
+        <a href="add-words.html" class="active">Add Words</a>
+        <a href="add-lessons.html">Add Lessons</a>
+    </div>
+
+    <main>
+        <h1>Add New Words</h1>
+        <p>Contribute new vocabulary to the EthioLing dictionary.</p>
+
+        <section class="content">
+            <h2>Word Information</h2>
+
+            <form>
+                <label>Word</label>
+                <input type="text" placeholder="Enter a word">
+
+                <label>Meaning</label>
+                <input type="text" placeholder="Enter the meaning">
+
+                <label>Language</label>
+                <select>
+                    <option value="">Select language</option>
+                    <option>Amharic</option>
+                    <option>Afaan Oromo</option>
+                    <option>Tigrinya</option>
+                    <option>Somali</option>
+                </select>
+
+                <label>English Translation</label>
+                <input type="text" placeholder="Enter English translation">
+
+                <label>Pronunciation Audio</label>
+                <input type="file" accept="audio/*">
+
+                <button type="button">Add Word</button>
+            </form>
+        </section>
+
+    </main>
+
+</body>
+</html>
