@@ -3,119 +3,112 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EthioLing - Learner</title>
+    <title>Learner Dashboard - EthioLing</title>
+
     <link rel="stylesheet" href="learner.css">
 </head>
+
 <body>
 
-<header>
-    <h2>EthioLing</h2>
+    <header>
+        <h2>EthioLing</h2>
+        <a href="../LOGIN/login.html">Logout</a>
+    </header>
 
-    <nav>
-        <a href="../LANDSCAPE/index.html">Home</a>
-        <a href="learner.html">Learner</a>
+    <div class="sidebar">
+
+        <h3>Learner Menu</h3>
+
+        <a href="learner.html" class="active">Dashboard</a>
+
+        <a href="../LESSON/lesson.html">Lessons</a>
+
+        <a href="../DICTIONARY/dictionary.html">Dictionary</a>
+
+        <a href="../quiz/quiz.html">Quizzes</a>
+
+        <a href="../STREAK/streak.html">My Streak</a>
+
         <a href="profile.html">My Profile</a>
-    </nav>
-</header>
 
-<main>
+        <a href="../LANDSCAPE/index.html">Home</a>
 
-    <section class="welcome">
-        <h1>Welcome to EthioLing!</h1>
-        <p>
-            Start your journey of learning Ethiopian languages.
-            Explore new words, improve your vocabulary and practice
-            everyday expressions.
-        </p>
-        <a href="#activities" class="btn">Start Learning</a>
-    </section>
+    </div>
 
-    <section>
-        <h2>Explore Ethiopian Languages</h2>
+    <main>
 
-        <div class="language-list">
+        <section class="welcome">
 
-            <div class="card">
-                <h3>Amharic</h3>
-                <p>Learn Amharic words, greetings and everyday expressions.</p>
-                <a href="../LANGUAGE/language.html">Explore Amharic</a>
+            <h1>Welcome to Your Learning Dashboard!</h1>
+
+            <p>
+                Welcome to EthioLing! Start learning Ethiopian
+                languages and discover new words, expressions
+                and cultures.
+            </p>
+
+        </section>
+
+        <section class="dashboard-container">
+
+            <div class="dashboard-card">
+                <h2>Lessons</h2>
+
+                <p>
+                    Explore language lessons and learn
+                    everyday conversations.
+                </p>
+
+                <a href="../LESSON/lesson.html">Explore Lessons</a>
             </div>
 
-            <div class="card">
-                <h3>Afaan Oromo</h3>
-                <p>Discover Afaan Oromo vocabulary and common expressions.</p>
-                <a href="../LANGUAGE/language.html">Explore Afaan Oromo</a>
-            </div>
+            <div class="dashboard-card">
+                <h2>Dictionary</h2>
 
-            <div class="card">
-                <h3>Tigrinya</h3>
-                <p>Learn useful Tigrinya words and expressions.</p>
-                <a href="../LANGUAGE/language.html">Explore Tigrinya</a>
-            </div>
+                <p>
+                    Find new words, translations
+                    and their meanings.
+                </p>
 
-            <div class="card">
-                <h3>Somali</h3>
-                <p>Discover Somali vocabulary and greetings.</p>
-                <a href="../LANGUAGE/language.html">Explore Somali</a>
-            </div>
-
-        </div>
-    </section>
-
-    <section id="activities">
-        <h2>Learning Activities</h2>
-
-        <div class="activities">
-
-            <div class="card">
-                <h3>Dictionary</h3>
-                <p>Find words and learn their meanings.</p>
                 <a href="../DICTIONARY/dictionary.html">Open Dictionary</a>
             </div>
 
-            <div class="card">
-                <h3>Lessons</h3>
-                <p>Read lessons and learn new vocabulary.</p>
-                <a href="../LESSON/lesson.html">View Lessons</a>
+            <div class="dashboard-card">
+                <h2>Quizzes</h2>
+
+                <p>
+                    Test your language knowledge
+                    through interesting quizzes.
+                </p>
+
+                <a href="../quiz/quiz.html">Start Quiz</a>
             </div>
 
-            <div class="card">
-                <h3>Quizzes</h3>
-                <p>Test your knowledge through language quizzes.</p>
-                <a href="../quiz/quiz.html">Take a Quiz</a>
+            <div class="dashboard-card">
+                <h2>My Streak</h2>
+
+                <p>
+                    Track your learning activities
+                    and stay motivated every day.
+                </p>
+
+                <a href="../STREAK/streak.html">View Streak</a>
             </div>
 
-        </div>
-    </section>
+        </section>
 
-    <section>
-        <h2>My Learning Progress</h2>
+        <section class="learning-info">
 
-        <div class="progress-cards">
+            <h2>Keep Learning!</h2>
 
-            <div class="card">
-                <h3>Available Languages</h3>
-                <p class="number">4</p>
-            </div>
+            <p>
+                Practice every day, learn new vocabulary
+                and improve your Ethiopian language skills.
+            </p>
 
-            <div class="card">
-                <h3>Available Lessons</h3>
-                <p class="number">12</p>
-            </div>
+        </section>
 
-            <div class="card">
-                <h3>Learning Streak</h3>
-                <p class="number">5 Days</p>
-            </div>
-
-        </div>
-    </section>
-
-</main>
-
-<footer>
-    <p>&copy; 2026 EthioLing. All Rights Reserved.</p>
-</footer>
+    </main>
 
 </body>
 </html>
