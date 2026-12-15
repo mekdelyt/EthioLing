@@ -3,92 +3,108 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dictionary - Ethioling</title>
-    
-    <!-- Font Awesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- Dictionary CSS -->
-    <link rel="stylesheet" href="Dictionary.css">
+    <title>EthioLing - Dictionary</title>
+    <link rel="stylesheet" href="dictionary.css">
 </head>
+
 <body>
+    <header>
+        <h2>EthioLing</h2>
 
-    <!-- TOP NAVIGATION -->
-    <div class="top-nav-container">
-        <nav class="top-nav">
-            <div class="logo">
-                <!-- Goes up one folder to find logo.png -->
-                <img src="../logo.png" class="logo-img" alt="Ethioling Logo">
-                <span>ETHIOLING</span>
-            </div>
-
-            <div class="nav-links">
-                <!-- Goes up one folder to find other pages -->
-                <a href="../home.html" class="nav-item"><i class="fa-solid fa-house"></i> Home</a>
-                <a href="../lesson.html" class="nav-item"><i class="fa-solid fa-book"></i> Lesson</a>
-                <a href="../hub.html" class="nav-item"><i class="fa-solid fa-earth-africa"></i> Hub</a>
-                <a href="dictionary.html" class="nav-item active"><i class="fa-solid fa-magnifying-glass"></i> Dictionary</a>
-                <a href="../contribute.html" class="nav-item"><i class="fa-solid fa-plus"></i> Contribute</a>
-                <a href="../QUIZ/quiz.html" class="nav-item"><i class="fa-solid fa-clipboard-question"></i> Quiz</a>
-                <a href="../STREAK/streak.html" class="nav-item"><i class="fa-solid fa-fire"></i> Streak</a>
-            </div>
-
-            <div class="signout" onclick="window.location.href='../index.html'">sign out</div>
+        <nav>
+            <a href="../LANDSCAPE/index.html">Home</a>
+            <a href="../LANGUAGE/language.html">Languages</a>
+            <a href="../LESSON/lesson.html">Lessons</a>
+            <a href="../LOGIN/login.html">Login</a>
         </nav>
-    </div>
+    </header>
+    <main>
 
-    <!-- MAIN CONTENT -->
-    <div class="page-container">
-        
-        <!-- Search Bar -->
-        <div class="search-container">
-            <input type="text" id="searchInput" placeholder="Search Words, Phrases, and idioms...">
-            <select id="langSelect" class="lang-select">
-                <option>Amharic</option>
-                <option>Afan Oromo</option>
-                <option>Tigrigna</option>
-            </select>
-        </div>
+        <section class="welcome">
+            <h1>Language Dictionary</h1>
+            <p>
+                Explore Ethiopian words, meanings and translations.
+                Learn new words from different Ethiopian languages.
+            </p>
+        </section>
+        <section class="search-section">
+            <h2>Find a Word</h2>
 
-        <!-- Page Title -->
-        <h2 class="page-title">Translation: Dictionary Words – Multilingual Example</h2>
-        
-        <!-- Table -->
-        <div class="table-wrap">
-            <table id="dictionaryTable">
-                <thead>
-                    <tr>
-                        <th>Word</th>
-                        <th>Amharic</th>
-                        <th>Afan Oromo</th>
-                        <th>Tigrinya</th>
-                        <th>Somali</th>
-                        <th>Sidama</th>
-                        <th>Wolayita</th>
-                        <th class="icon-col"></th>
-                        <th class="icon-col"></th>
-                        <th>Status</th>
-                    </tr>
-                </thead>
-                <tbody id="dictionaryBody">
-                    <!-- Rows injected by dictionary.js -->
-                </tbody>
-            </table>
-        </div>
-        
-        <!-- Highlight Pill -->
-        <div class="highlight-words" id="highlightWords">
-            <span class="words">selam, ameseginalehu, enkoy</span>
-            <button class="close-pill" id="closePill">✖️</button>
-        </div>
-        
-        <!-- Footer -->
-        <div class="footer-note">
-            Translation Dictionary – Ethiopian Languages Example
-        </div>
-    </div>
+            <div class="search-box">
+                <input type="text" placeholder="Search for a word...">
 
-    <!-- Dictionary JS -->
-    <script src="dictionary.js"></script>
+                <select>
+                    <option>All Languages</option>
+                    <option>Amharic</option>
+                    <option>Afaan Oromo</option>
+                    <option>Tigrinya</option>
+                    <option>Somali</option>
+                </select>
+
+                <button type="button">Search</button>
+            </div>
+        </section>
+        <section class="dictionary">
+            <h2>Common Words</h2>
+
+            <div class="word-container">
+
+                <div class="word-card">
+                    <h3>Selam</h3>
+                    <p class="language">Amharic</p>
+                    <p><strong>Meaning:</strong> Hello / Peace</p>
+                    <p><strong>Translation:</strong> Hello</p>
+                </div>
+
+                <div class="word-card">
+                    <h3>Akkam</h3>
+                    <p class="language">Afaan Oromo</p>
+                    <p><strong>Meaning:</strong> How</p>
+                    <p><strong>Translation:</strong> How</p>
+                </div>
+
+                <div class="word-card">
+                    <h3>Selam</h3>
+                    <p class="language">Tigrinya</p>
+                    <p><strong>Meaning:</strong> Peace</p>
+                    <p><strong>Translation:</strong> Peace</p>
+                </div>
+
+                <div class="word-card">
+                    <h3>Iska Warran</h3>
+                    <p class="language">Somali</p>
+                    <p><strong>Meaning:</strong> How are you?</p>
+                    <p><strong>Translation:</strong> How are you?</p>
+                </div>
+
+                <div class="word-card">
+                    <h3>Ameseginalehu</h3>
+                    <p class="language">Amharic</p>
+                    <p><strong>Meaning:</strong> Thank you</p>
+                    <p><strong>Translation:</strong> Thank you</p>
+                </div>
+
+                <div class="word-card">
+                    <h3>Galatoomi</h3>
+                    <p class="language">Afaan Oromo</p>
+                    <p><strong>Meaning:</strong> Thank you</p>
+                    <p><strong>Translation:</strong> Thank you</p>
+                </div>
+
+            </div>
+        </section>
+        <section class="dictionary-tip">
+            <h2>Learning Tip</h2>
+            <p>
+                Try to learn at least three new words every day.
+                Practice using them in simple sentences.
+            </p>
+        </section>
+
+    </main>
+    <footer>
+        <p>© 2026 EthioLing. Learn Languages, Connect Cultures.</p>
+    </footer>
+
 </body>
 </html>
